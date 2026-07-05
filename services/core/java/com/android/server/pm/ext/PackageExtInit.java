@@ -71,7 +71,6 @@ public class PackageExtInit implements ParsingPackageUtils.PackageExtInitIface {
             case PLAY_STORE_NAME -> validate(PLAY_STORE, 0L, mainGmsCerts());
             case G_SEARCH_APP_NAME -> validate(G_SEARCH_APP, 0L, mainGmsCerts());
             case EUICC_SUPPORT_PIXEL_NAME -> validateSystemPkg(EUICC_SUPPORT_PIXEL);
-            case G_EUICC_LPA_NAME -> validateSystemPkg(G_EUICC_LPA);
             case G_CARRIER_SETTINGS_NAME -> validate(G_CARRIER_SETTINGS, 37L,
                     "c00409b6524658c2e8eb48975a5952959ea3707dd57bc50fd74d6249262f0e82");
             case G_CAMERA_NAME -> validate(G_CAMERA, 65820000L,

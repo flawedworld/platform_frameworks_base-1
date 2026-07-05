@@ -5848,8 +5848,6 @@ package android.ext {
     field public static final String G_CAMERA_NAME = "com.google.android.GoogleCamera";
     field public static final int G_CARRIER_SETTINGS = 7; // 0x7
     field public static final String G_CARRIER_SETTINGS_NAME = "com.google.android.carrier";
-    field public static final int G_EUICC_LPA = 6; // 0x6
-    field public static final String G_EUICC_LPA_NAME = "com.google.android.euicc";
     field public static final int G_SEARCH_APP = 4; // 0x4
     field public static final String G_SEARCH_APP_NAME = "com.google.android.googlequicksearchbox";
     field public static final int PIXEL_CAMERA_SERVICES = 9; // 0x9

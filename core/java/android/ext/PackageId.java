@@ -27,8 +27,9 @@ public interface PackageId {
     String EUICC_SUPPORT_PIXEL_NAME = "com.google.euiccpixel";
     int EUICC_SUPPORT_PIXEL = 5;
 
-    String G_EUICC_LPA_NAME = "com.google.android.euicc";
-    int G_EUICC_LPA = 6;
+    // no longer needed (replaced by the GrapheneOS eSIM LPA app,
+    // app.grapheneos.eSIM, which needs no PackageId special-casing):
+    // int G_EUICC_LPA = 6
 
     String G_CARRIER_SETTINGS_NAME = "com.google.android.carrier";
     int G_CARRIER_SETTINGS = 7;

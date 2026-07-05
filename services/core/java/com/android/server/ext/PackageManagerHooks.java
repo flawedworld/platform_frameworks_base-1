@@ -166,7 +166,6 @@ public class PackageManagerHooks {
                     case PackageId.GMS_CORE:
                     case PackageId.PLAY_STORE:
                     case PackageId.EUICC_SUPPORT_PIXEL:
-                    case PackageId.G_EUICC_LPA:
                     case PackageId.PIXEL_CAMERA_SERVICES:
                     case PackageId.ANDROID_AUTO:
                         return true;
